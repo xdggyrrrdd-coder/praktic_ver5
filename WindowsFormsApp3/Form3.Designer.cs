@@ -39,15 +39,15 @@ namespace WindowsFormsApp3
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(139, 96);
+            this.label3.Location = new System.Drawing.Point(107, 95);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(28, 13);
+            this.label3.Size = new System.Drawing.Size(112, 13);
             this.label3.TabIndex = 8;
-            this.label3.Text = "Test";
+            this.label3.Text = "Выберете кем войти";
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Location = new System.Drawing.Point(17, 35);
+            this.pictureBox1.Location = new System.Drawing.Point(21, 42);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(291, 380);
             this.pictureBox1.TabIndex = 9;
@@ -83,7 +83,7 @@ namespace WindowsFormsApp3
             this.Controls.Add(this.label3);
             this.Controls.Add(this.pictureBox1);
             this.Name = "Form3";
-            this.Text = "Form3";
+            this.Text = "Форма входа";
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();

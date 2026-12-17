@@ -51,11 +51,11 @@ namespace WindowsFormsApp3
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(135, 50);
+            this.label3.Location = new System.Drawing.Point(88, 59);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(28, 13);
+            this.label3.Size = new System.Drawing.Size(143, 13);
             this.label3.TabIndex = 7;
-            this.label3.Text = "Test";
+            this.label3.Text = "Введите данные для входа";
             // 
             // label1
             // 
@@ -124,7 +124,7 @@ namespace WindowsFormsApp3
             this.Controls.Add(this.label3);
             this.Controls.Add(this.pictureBox1);
             this.Name = "Form1";
-            this.Text = "10";
+            this.Text = "Вход Администратора";
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();

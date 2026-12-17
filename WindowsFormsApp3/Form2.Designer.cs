@@ -127,8 +127,8 @@ namespace WindowsFormsApp3
             this.comboBoxGrade.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboBoxGrade.Items.AddRange(new object[] {
             "Без сортировки",
-            "От большей к меньшему",
-            "От меньшего к большему"});
+            "От меньшего к большему",
+            "От большей к меньшему"});
             this.comboBoxGrade.Location = new System.Drawing.Point(46, 305);
             this.comboBoxGrade.MaxDropDownItems = 3;
             this.comboBoxGrade.Name = "comboBoxGrade";
